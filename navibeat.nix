@@ -10,8 +10,8 @@ let
   # `version` and `hash` are rewritten in place by
   # .github/workflows/bump-navibeat.yml. Keep both on their own line, in this
   # exact `name = "value";` shape — the workflow's sed patterns anchor on it.
-  version = "1.0.97";
-  hash = "sha256-MFdVXrtnM2UyDXmDAnr5f2554o9X5FC+kS6Ay6zGr4Q=";
+  version = "1.0.98";
+  hash = "sha256-CxTaQ4tyPLNOeHVwNS6BQ1C+0icth3TI5zBm0JHY/Ls=";
 
   # The full build, not `-slim`: it carries its own JRE *and* its own VLC, which
   # AppRun points at via LD_LIBRARY_PATH/VLC_PLUGIN_PATH, so there is no system
